@@ -29,11 +29,11 @@ Follow these steps to create a Spotify Developer Application and get the require
 3. Follow the instructions listed on the application page
 
 # Microsoft App Center
-The code is using Microsoft's App Center for . To enable that functionality, you'll need to put an API key in the following locations:
+The code is using Microsoft's App Center for analytics. Read more [here](https://docs.microsoft.com/en-us/appcenter/sdk/analytics/android). To enable that functionality, you'll need to put an api key in the following locations:
 
 * [MainActivity.cs line 37](https://github.com/HGTP/hgtp-capstone/blob/95cfa3ac466fcbf76f0fc0afb6358fefdf63611c/gestr-app/RevisedGestrApp/RevisedGestrApp/RevisedGestrApp.Android/MainActivity.cs#L54)
 
 ## Set up in App Center
-1. Go to [App Center](https://appcenter.ms/) and create an account if you don't have one
-2. 
+1. Go to the [App Center](https://appcenter.ms/) and create an account if you don't have one
+2. Create an app, and copy the app secret generated into the code. See this guide for detailed directions: [Microsoft Android App Center Guide](https://docs.microsoft.com/en-us/appcenter/sdk/getting-started/android)
 
