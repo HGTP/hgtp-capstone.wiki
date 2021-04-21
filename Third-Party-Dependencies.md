@@ -3,7 +3,9 @@
 2. [Spotify API](#spotify-api)
 
 # Google Directions API
-The Google Directions API is used 
+The code is using Google's API for GPS directions. To enable that functionality, you'll need to put an API key in the following locations:
+
+* [GPSManager.cs line 37](https://github.com/HGTP/hgtp-capstone/blob/95cfa3ac466fcbf76f0fc0afb6358fefdf63611c/gestr-app/RevisedGestrApp/RevisedGestrApp/RevisedGestrApp.Android/Services/GPS/GPSManager.cs#L37)
 
 ## Set up in Cloud Console
 1. Go to [The Directions API overview](https://developers.google.com/maps/documentation/directions/overview)
