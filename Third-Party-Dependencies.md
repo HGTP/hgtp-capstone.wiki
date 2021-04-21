@@ -11,7 +11,11 @@ The Google Directions API is used
 3. Follow instructions on the page to get an API key
 
 # Spotify API
-Spotify's API is used 
+The code is using Spotify's API. To enable that functionality, you'll need to put a client id in the following locations:
+
+* [SpotifyManager.cs line 58](https://github.com/HGTP/hgtp-capstone/blob/95cfa3ac466fcbf76f0fc0afb6358fefdf63611c/gestr-app/RevisedGestrApp/RevisedGestrApp/RevisedGestrApp.Android/Services/Music/SpotifyManager.cs#L58)
+* [SpotifyManager.cs line 67](https://github.com/HGTP/hgtp-capstone/blob/95cfa3ac466fcbf76f0fc0afb6358fefdf63611c/gestr-app/RevisedGestrApp/RevisedGestrApp/RevisedGestrApp.Android/Services/Music/SpotifyManager.cs#L67)
+* [SpotifyManager.cs line 133](https://github.com/HGTP/hgtp-capstone/blob/95cfa3ac466fcbf76f0fc0afb6358fefdf63611c/gestr-app/RevisedGestrApp/RevisedGestrApp/RevisedGestrApp.Android/Services/Music/SpotifyManager.cs#L133)
 
 **Note:** When using the Spotify Developer services you have to agree to the terms of use, make sure your version of the app follows them! This version has an attempt at it, but there is always more that can be done. 
 
