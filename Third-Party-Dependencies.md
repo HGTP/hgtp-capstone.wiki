@@ -39,4 +39,4 @@ The code is using Microsoft's App Center for analytics. Read more [here](https:/
 2. Create an app, and copy the app secret generated into the code. See this guide for detailed directions: [Microsoft Android App Center Guide](https://docs.microsoft.com/en-us/appcenter/sdk/getting-started/android)
 
 # Okta
-Please see the [Okta page]() for more detailed information.
+Please see the [Auth page](https://github.com/HGTP/hgtp-capstone/wiki/Auth#auth) for more detailed information.
