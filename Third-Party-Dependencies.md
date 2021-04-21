@@ -21,6 +21,6 @@ The code is using Spotify's API. To enable that functionality, you'll need to pu
 
 ## Getting a Spotify Client ID
 Follow these steps to create a Spotify Developer Application and get the required Spotify client id:
-1. Go to [the Spotify Developer Dashboard.](https://developer.spotify.com/dashboard/login)
+1. Go to [the Spotify Developer Dashboard](https://developer.spotify.com/dashboard/login)
 2. If you don't have an existing Spotify account you'll need to make one
 3. Follow the instructions listed on the application page
