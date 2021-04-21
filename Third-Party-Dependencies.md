@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Google Directions API](#google-directions-api)
 2. [Spotify API](#spotify-api)
+3. [Microsoft App Center](#microsoft-app-center)
 
 # Google Directions API
 The code is using Google's API for GPS directions. To enable that functionality, you'll need to put an API key in the following locations:
@@ -26,3 +27,13 @@ Follow these steps to create a Spotify Developer Application and get the require
 1. Go to [the Spotify Developer Dashboard](https://developer.spotify.com/dashboard/login)
 2. If you don't have an existing Spotify account you'll need to make one
 3. Follow the instructions listed on the application page
+
+# Microsoft App Center
+The code is using Microsoft's App Center for . To enable that functionality, you'll need to put an API key in the following locations:
+
+* [MainActivity.cs line 37](https://github.com/HGTP/hgtp-capstone/blob/95cfa3ac466fcbf76f0fc0afb6358fefdf63611c/gestr-app/RevisedGestrApp/RevisedGestrApp/RevisedGestrApp.Android/MainActivity.cs#L54)
+
+## Set up in App Center
+1. Go to [App Center](https://appcenter.ms/) and create an account if you don't have one
+2. 
+
