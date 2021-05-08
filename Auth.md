@@ -1,4 +1,3 @@
-# Auth
 The mobile app and the website are both set up to communicate with the API using the same user base. We developed this product with Okta. As with all other third party dependency values and secrets, it is specified in the code where you have to update values such as the issuer url and client id provided by Okta.
 
 ## Okta
